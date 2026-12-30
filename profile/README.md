@@ -44,9 +44,9 @@ Exact project list from Samuel. Names and countries only. Client code stays priv
 | Project | Country |
 |---------|---------|
 | [EduPilot Mobile](https://play.google.com/store/apps/details?id=com.youngdevs.edupilot) |  |
-| [RoyalCare Health LLC](https://royalcaremedcenter.com/) | USA |
-| [YDShop](https://youngdevsshop.com/) | Rwanda |
-| [REACH](https://reachlib.org/) | USA |
+| [RoyalCare Health LLC](https://royalcarehealthllc.com/) | USA |
+| [YDShop](https://shop.youngdevsofficial.com/) | Rwanda |
+| [REACH](https://reach.youngdevsofficial.com/) | USA |
 | [YA4C](https://ya4c.youngdevsofficial.com) | Rwanda |
 | [ESFANS Academy](https://efansacademy.com), developed by Young Devs | Liberia |
 | Modern Barber Obo | Liberia |
