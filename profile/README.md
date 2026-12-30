@@ -55,7 +55,7 @@ Exact project list from Samuel. Names and countries only. Client code stays priv
 | [EduPilot Web](https://edupilot.youngdevsofficial.com/) |  |
 | [UNSEA](https://unsea1.org/) | Rwanda |
 | [ESFANS Health School of Professional Studies](https://nursing.efansacademy.com), developed by Young Devs | Liberia |
-| Liberia Commerce Hub | Liberia |
+| [Liberia Shop](https://lib-onlineshop.gt.tc/?i=2), CTO Archie K Gonwoe Jr | Liberia |
 | SUYA | Liberia |
 | [SAVE LIFE PODIM](https://savelife.youngdevsofficial.com), developed by Young Devs Ltd. Humanitarian, verified, and transparent. |  |
 
