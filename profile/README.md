@@ -51,7 +51,7 @@ Exact project list from Samuel. Names and countries only. Client code stays priv
 | [ESFANS Academy](https://efansacademy.com), developed by Young Devs | Liberia |
 | Modern Barber Obo | Liberia |
 | [E-Queue](https://e-queueportal.gt.tc/visitor.php) | Rwanda |
-| [God's Willing](https://godswilling.youngdevsofficial.com/) | Liberia |
+| [God's Willing](https://godwilling.gt.tc/public/) | Liberia |
 | [EduPilot Web](https://edupilot.youngdevsofficial.com/) |  |
 | UNSEA | Rwanda |
 | [ESFANS Health](https://esfans.com/) | Liberia |
