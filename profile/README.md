@@ -4,26 +4,30 @@
 
 <h1 align="center">Young Devs Ltd</h1>
 
+<p align="center"><strong>Websites, software, e-commerce, school systems, mobile apps, and practical tech training for Liberia, Rwanda and beyond.</strong></p>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Websites-7C3AED?style=for-the-badge" alt="Websites" />
-  <img src="https://img.shields.io/badge/Software-DB2777?style=for-the-badge" alt="Software" />
-  <img src="https://img.shields.io/badge/E--Commerce-9333EA?style=for-the-badge" alt="E-Commerce" />
-  <img src="https://img.shields.io/badge/Training-2563EB?style=for-the-badge" alt="Training" />
+  <a href="https://youngdevsofficial.com"><img src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge" alt="Website" /></a>
+  <a href="https://youngdevsofficial.com/service"><img src="https://img.shields.io/badge/Services-DB2777?style=for-the-badge" alt="Services" /></a>
+  <a href="https://youngdevsofficial.com/classes"><img src="https://img.shields.io/badge/Training-2563EB?style=for-the-badge" alt="Training" /></a>
+  <a href="https://youngdevsofficial.com/portfolio"><img src="https://img.shields.io/badge/Portfolio-9333EA?style=for-the-badge" alt="Portfolio" /></a>
 </p>
 
-**Young Devs Ltd builds websites, software, e-commerce, school systems and mobile apps, with practical tech training for Liberia, Rwanda and beyond.**
+Young Devs Ltd is in Nyanza, Rwanda. We build digital products for schools, businesses, churches, and organizations, and we share safe public projects here for students and learners.
 
-Young Devs Ltd is in Nyanza, Rwanda. See our website for current services, courses, and prices: https://youngdevsofficial.com
+---
 
 ## Services
 
-* Website development
-* E-commerce
-* School systems
-* Mobile apps
-* Custom software
+| Service | What it covers |
+|---------|----------------|
+| Website development | Websites for organizations and businesses |
+| E-commerce | Online stores and selling systems |
+| School systems | Digital systems for schools |
+| Mobile apps | Apps for services users need on their phones |
+| Custom software | Software built for a specific workflow |
 
-Current service details and prices: https://youngdevsofficial.com/service
+Current service details: [youngdevsofficial.com/service](https://youngdevsofficial.com/service)
 
 ## EduPilot for Liberian teachers
 
@@ -33,13 +37,15 @@ EduPilot is a teaching and curriculum tool. It is not a school administration or
 
 ## Training
 
-We offer practical online training. Course names, prices, and availability change, so this profile does not list them permanently.
+We offer practical online training. Course names, prices, and availability change, so they are not listed permanently here.
 
-See current courses here: https://youngdevsofficial.com/classes
+See current courses: [youngdevsofficial.com/classes](https://youngdevsofficial.com/classes)
+
+---
 
 ## Portfolio projects
 
-Exact project list from Samuel. Names and countries only. Client code stays private. Full portfolio: https://youngdevsofficial.com/portfolio
+Names, countries, and links only. Client code stays private. Full portfolio: [youngdevsofficial.com/portfolio](https://youngdevsofficial.com/portfolio)
 
 | Project | Country |
 |---------|---------|
@@ -71,19 +77,30 @@ Exact testimonials published on our homepage:
 >
 > Falcon N. Dayrell, Head Administrator, YA4C
 
-More testimonials, including Essa Sheriff, Owner of ESFANS Academy and ESFANS Health School of Professional Studies, are published at https://youngdevsofficial.com/
+More testimonials, including Essa Sheriff, Owner of ESFANS Academy and ESFANS Health School of Professional Studies, are published at [youngdevsofficial.com](https://youngdevsofficial.com/)
 
-## Open source and learning projects
+---
 
-We share safe public projects here so students can study real code. Originals by our developer Samuel Bondo stay on his personal profile, and company copies are forked into this organization with credit to him.
+## Open source and learning
 
-* [ecommerce-web-app](https://github.com/Young-Devs-Ltd/ecommerce-web-app): a full online store built with React, Node.js, and MySQL for students and learners. Developed by Samuel Bondo.
-* [young-devs-offline-crm](https://github.com/Young-Devs-Ltd/young-devs-offline-crm): an offline customer, sales, payment, receipt, and task system that needs no hosting. Developed by Samuel Bondo.
-* [young-devs-excel-crm](https://github.com/Young-Devs-Ltd/young-devs-excel-crm): the same business system in Excel, with app style screens. Developed by Samuel Bondo.
+Public projects for students and learners, with credit to the developers who built them. Private and client code is never published here. Public repositories use example data only.
 
-Private and client code is never published here. Public repositories use example data only.
+| Project | Credit |
+|---------|--------|
+| [ecommerce-web-app](https://github.com/Young-Devs-Ltd/ecommerce-web-app), a full online store built with React, Node.js, and MySQL | Samuel Bondo |
+| [young-devs-offline-crm](https://github.com/Young-Devs-Ltd/young-devs-offline-crm), an offline customer, sales, payment, receipt, and task system that needs no hosting | Samuel Bondo |
+| [young-devs-excel-crm](https://github.com/Young-Devs-Ltd/young-devs-excel-crm), the same business system in Excel, with app style screens | Samuel Bondo |
+| [Liberia Shop](https://lib-onlineshop.gt.tc/?i=2) | CTO Archie K Gonwoe Jr |
+
+Original open source work by Samuel Bondo also lives on his personal profile: [github.com/samuelbondo](https://github.com/samuelbondo)
 
 ## Contact
+
+<p align="center">
+  <a href="https://youngdevsofficial.com"><img src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge" alt="Website" /></a>
+  <a href="https://wa.me/250794047261"><img src="https://img.shields.io/badge/WhatsApp-DB2777?style=for-the-badge" alt="WhatsApp" /></a>
+  <a href="mailto:info@youngdevsofficial.com"><img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge" alt="Email" /></a>
+</p>
 
 * Website: https://youngdevsofficial.com
 * Current courses: https://youngdevsofficial.com/classes
