@@ -50,13 +50,14 @@ Exact project list from Samuel. Names and countries only. Client code stays priv
 | [YA4C](https://ya4c.youngdevsofficial.com) | Rwanda |
 | [ESFANS Academy](https://efansacademy.com), developed by Young Devs | Liberia |
 | Modern Barber Obo | Liberia |
-| [E-Queue](https://equeue.youngdevsofficial.com/) | Rwanda |
+| [E-Queue](https://e-queueportal.gt.tc/visitor.php) | Rwanda |
 | [God's Willing](https://godswilling.youngdevsofficial.com/) | Liberia |
 | [EduPilot Web](https://edupilot.youngdevsofficial.com/) |  |
 | UNSEA | Rwanda |
 | [ESFANS Health](https://esfans.com/) | Liberia |
 | Liberia Commerce Hub | Liberia |
 | SUYA | Liberia |
+| [SAVE LIFE PODIM](https://savelife.youngdevsofficial.com), developed by Young Devs Ltd. Humanitarian, verified, and transparent. |  |
 
 ## Trusted by leaders we serve
 
