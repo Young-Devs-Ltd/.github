@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://youngdevsofficial.com/assets/images/logo.jpg" alt="Young Devs Ltd logo" width="180" />
+  <img src="logo-transparent.png" alt="Young Devs Ltd logo" width="220" />
 </p>
 
 <h1 align="center">Young Devs Ltd</h1>
