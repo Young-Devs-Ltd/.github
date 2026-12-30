@@ -1,8 +1,19 @@
-# Young Devs Ltd
+<p align="center">
+  <img src="https://youngdevsofficial.com/assets/images/logo.jpg" alt="Young Devs Ltd logo" width="180" />
+</p>
+
+<h1 align="center">Young Devs Ltd</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Websites-7C3AED?style=for-the-badge" alt="Websites" />
+  <img src="https://img.shields.io/badge/Software-DB2777?style=for-the-badge" alt="Software" />
+  <img src="https://img.shields.io/badge/E--Commerce-9333EA?style=for-the-badge" alt="E-Commerce" />
+  <img src="https://img.shields.io/badge/Training-2563EB?style=for-the-badge" alt="Training" />
+</p>
 
 **Young Devs Ltd builds websites, software, e-commerce, school systems and mobile apps, with practical tech training for Liberia, Rwanda and beyond.**
 
-We are based in Nyanza, Rwanda, with roots in Liberia. Our website reports 80+ students trained, 15+ projects delivered, 5+ years of experience, and 6 core services. We work with schools, businesses, churches, organizations, and learners, in person and online.
+We are based in Nyanza, Rwanda, with roots in Liberia. We work with schools, businesses, churches, organizations, and learners, in person and online.
 
 ## Services and starting prices
 
@@ -50,7 +61,7 @@ These projects are already public on our website portfolio. Names and links only
 
 ## Open source and learning projects
 
-We share safe public projects here so students can study real code. Originals by our developer Samuel Bondo stay on his personal profile, and company copies are forked into this organization with credit to him.
+We share safe public projects here so students can study real code. Originals by our developer Samuel Bondo stay on his personal profile, and company copies are forked into this organization with credit to him. That way his personal profile keeps its work, and Young Devs still shows proof in public.
 
 * [ecommerce-web-app](https://github.com/Young-Devs-Ltd/ecommerce-web-app): a full online store built with React, Node.js, and MySQL for students and learners. Developed by Samuel Bondo.
 * [young-devs-offline-crm](https://github.com/Young-Devs-Ltd/young-devs-offline-crm): an offline customer, sales, payment, receipt, and task system that needs no hosting. Developed by Samuel Bondo.
