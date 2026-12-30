@@ -39,24 +39,24 @@ See current courses here: https://youngdevsofficial.com/classes
 
 ## Portfolio projects
 
-Exact project names and countries from our public portfolio. Names and links only. Client code stays private. Full portfolio: https://youngdevsofficial.com/portfolio
+Exact project list from Samuel. Names and countries only. Client code stays private. Full portfolio: https://youngdevsofficial.com/portfolio
 
 | Project | Country |
 |---------|---------|
-| [EduPilot Mobile App](https://play.google.com/store/apps/details?id=com.youngdevs.edupilot) | Mobile app |
-| [EduPilot Web Platform](https://edupilot.youngdevsofficial.com/) | Liberia |
+| [EduPilot Mobile](https://play.google.com/store/apps/details?id=com.youngdevs.edupilot) |  |
+| [RoyalCare Health LLC](https://royalcaremedcenter.com/) | USA |
+| [YDShop](https://youngdevsshop.com/) | Rwanda |
+| [REACH](https://reachlib.org/) | USA |
+| [YA4C](https://ya4c.youngdevsofficial.com) | Rwanda |
 | [ESFANS Academy](https://efansacademy.com), developed by Young Devs | Liberia |
-| [ESFANS Health School of Professional Studies](https://esfans.com/) | Liberia |
-| [RoyalCare Medical Center](https://royalcaremedcenter.com/) | USA |
-| [REACH Liberia](https://reachlib.org/) | Liberia |
-| [Youth In Action For Christ (YA4C)](https://ya4c.youngdevsofficial.com) | Liberia |
-| [Barber Shop Booking App](https://samuelbondo.github.io/barber-shop/) | Rwanda |
-| [EQueue](https://equeue.youngdevsofficial.com/) | Rwanda |
-| [Gods Willing](https://godswilling.youngdevsofficial.com/) | Rwanda |
-| [YD Shop](https://youngdevsshop.com/) | Rwanda |
-| [Brew & Bean Café](https://samuelbondo.github.io/brew-bean-cafe/) | Rwanda |
-| [Aurelia Hair](https://samuelbondo.github.io/aurelia-hair/) | Rwanda |
-| [NovaFit Studio](https://samuelbondo.github.io/novafit-studio/) | Rwanda |
+| Modern Barber Obo | Liberia |
+| [E-Queue](https://equeue.youngdevsofficial.com/) | Rwanda |
+| [God's Willing](https://godswilling.youngdevsofficial.com/) | Liberia |
+| [EduPilot Web](https://edupilot.youngdevsofficial.com/) |  |
+| UNSEA | Rwanda |
+| [ESFANS Health](https://esfans.com/) | Liberia |
+| Liberia Commerce Hub | Liberia |
+| SUYA | Liberia |
 
 ## Trusted by leaders we serve
 
