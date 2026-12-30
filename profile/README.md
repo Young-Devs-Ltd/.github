@@ -1,53 +1,79 @@
 # Young Devs Ltd
 
-**We build software and train people to use technology with confidence.**
+**Young Devs Ltd builds websites, software, e-commerce, school systems and mobile apps, with practical tech training for Liberia, Rwanda and beyond.**
 
-Young Devs Ltd helps schools, businesses, churches, and organizations in Liberia and Rwanda move their work online, manage it better, and train their people in practical digital skills.
+We are based in Nyanza, Rwanda, with roots in Liberia. Our website reports 80+ students trained, 15+ projects delivered, 5+ years of experience, and 6 core services. We work with schools, businesses, churches, organizations, and learners, in person and online.
 
-Tell us what you are trying to do. We will help you choose the right tool, build it properly, and support your team as they learn to use it.
+## Services and starting prices
 
-## What we can build for you
+Prices below are the starting prices published on our website. Final quotes depend on the scope of your project.
 
-* **Websites** that present your organization clearly and make it easy for people to contact you
-* **E-commerce** stores where customers can view products, place orders, and pay online
-* **School management systems** for student records, results, fees, and daily school administration
-* **Mobile apps** for services your users need on their phones
-* **Custom software** built around the way your organization already works
-* **Digital marketing** support to help people find your services online
+* **Web Development**, from $299. Business websites, e-commerce stores, school systems, church websites, NGO websites, booking systems, and custom web applications.
+* **Mobile App Development**, from $799. Android apps, iOS apps, cross platform apps, and business apps with API integration.
+* **School Management Systems**, from $499. Student records, attendance, results, fees, report cards, timetables, and parent portals.
+* **E-Commerce Solutions**, from $399. Online stores with product catalogs, cart, checkout, payment integration, order management, and inventory.
+* **Digital Marketing**, from $99 per month. Social media management, content creation, Facebook and Instagram ads, Google Business Profile, and email marketing.
+* **Custom Software**, quoted per project. Business automation, CRM systems, inventory systems, and management tools built for your workflow.
 
-## Our product: EduPilot
+See full service details and packages at https://youngdevsofficial.com/service
 
-EduPilot is our school management product. It helps schools keep student information, results, fees, and administration in one place instead of scattered files and paper records.
+## EduPilot for Liberian teachers
 
-## Training that people can actually use
+[EduPilot](https://edupilot.youngdevsofficial.com/) is our curriculum, lesson planning, and assessment platform for Liberian teachers. It is built around the official Liberia Ministry of Education curriculum and helps teachers prepare lesson notes, schemes of work, assessment rubrics, and WASSCE preparation materials.
 
-We teach practical skills, not theory alone. Our training covers:
+EduPilot is a teaching and curriculum tool. It is not a school administration or fees system.
 
-* Computer basics for beginners and office teams
-* Web development for students and aspiring developers
-* AI video creation for content, marketing, and communication
-* Digital skills for schools, churches, businesses, and organizations
+## Training
 
-## Open source learning
+Our training is practical and project based. Published programs include:
 
-We also share learning projects in public so students can study real code and build on it. Start with our [ecommerce web app](https://github.com/Young-Devs-Ltd/ecommerce-web-app), a full online store built with React, Node.js, and MySQL for students and learners.
+* **Computer Basics**, 4 weeks, from $49. For complete beginners and office workers.
+* **Web Development**, 12 weeks, from $149. HTML, CSS, JavaScript, and PHP, ending with a live website.
+* **AI Video Creation**, 2 weeks, from $39. AI tools for video content, marketing, and social media.
+* **Digital Marketing**, 6 weeks, from $79.
+* **Graphic Design**, 6 weeks, from $69.
+* **School and corporate training**, custom quotes for schools, churches, and organizations.
 
-## Who we serve
+Students receive certificates and portfolio projects. Training is available in person in Nyanza, Rwanda, and online.
 
-Schools. Businesses. Churches. Organizations. Students and learners who want real technology skills.
+## Real projects you can visit
+
+These projects are already public on our website portfolio. Names and links only. Client code stays private.
+
+* [EduPilot](https://edupilot.youngdevsofficial.com/) for Liberian teachers
+* [RoyalCare Medical Center](https://royalcaremedcenter.com/)
+* [YD Shop](https://youngdevsshop.com/)
+* [REACH Liberia](https://reachlib.org/)
+* [Youth Alliance for Climate Action](https://ya4c.org/)
+* [ESFANS](https://esfans.com/)
+* Full portfolio: https://youngdevsofficial.com/portfolio
+
+## Open source and learning projects
+
+We share safe public projects here so students can study real code. Originals by our developer Samuel Bondo stay on his personal profile, and company copies are forked into this organization with credit to him.
+
+* [ecommerce-web-app](https://github.com/Young-Devs-Ltd/ecommerce-web-app): a full online store built with React, Node.js, and MySQL for students and learners. Developed by Samuel Bondo.
+* [young-devs-offline-crm](https://github.com/Young-Devs-Ltd/young-devs-offline-crm): an offline customer, sales, payment, receipt, and task system that needs no hosting. Developed by Samuel Bondo.
+* [young-devs-excel-crm](https://github.com/Young-Devs-Ltd/young-devs-excel-crm): the same business system in Excel, with app style screens. Developed by Samuel Bondo.
+
+Private and client code is never published here. Public repositories use example data only.
+
+## What clients and students say
+
+Testimonials published on our website include a school principal in Nyanza who moved student records and results online, a business owner in Monrovia who now receives orders through an online store, and a web development student who built a first website during training. Read them at https://youngdevsofficial.com/
 
 ## Why work with Young Devs
 
-* We build for your real work, not for show. Every project starts with the problem you need solved.
-* We explain things in plain language and train your people, so you are not left alone with a system you cannot use.
-* We understand the Liberia and Rwanda context, including the tools, budgets, and internet conditions our clients work with.
-* Software and training come from one team, so the people who build your system can also teach your team.
+* Affordable pricing built for African businesses and schools, with clear starting prices published in public.
+* We understand local needs in Liberia and Rwanda, including budgets and internet conditions.
+* Software and training come from one team, so we build your system and teach your people to use it.
+* Ongoing support after launch, in plain language.
 
 ## Start a project or book training
 
 * Website: https://youngdevsofficial.com
 * WhatsApp: [+250 794 047 261](https://wa.me/250794047261)
 * Email: info@youngdevsofficial.com
-* Location: Nyanza, Rwanda, serving clients in Rwanda and Liberia
+* Location: Nyanza, Rwanda, serving Liberia, Rwanda, and clients online
 
-Send us a message with what you need. We will reply and discuss the next step with you.
+Tell us what you need to build or learn. We will reply and discuss the next step with you.
