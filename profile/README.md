@@ -13,20 +13,17 @@
 
 **Young Devs Ltd builds websites, software, e-commerce, school systems and mobile apps, with practical tech training for Liberia, Rwanda and beyond.**
 
-We are based in Nyanza, Rwanda, with roots in Liberia. We work with schools, businesses, churches, organizations, and learners, in person and online.
+We are based in Nyanza, Rwanda, with roots in Liberia. We work with schools, businesses, churches, organizations, and learners.
 
 ## Services and starting prices
 
-Prices below are the starting prices published on our website. Final quotes depend on the scope of your project.
+* **Website**, from $299
+* **E-commerce**, from $699
+* **School system**, from $999
+* **Mobile app**, from $1299
+* **Custom software**, quoted per project
 
-* **Web Development**, from $299. Business websites, e-commerce stores, school systems, church websites, NGO websites, booking systems, and custom web applications.
-* **Mobile App Development**, from $799. Android apps, iOS apps, cross platform apps, and business apps with API integration.
-* **School Management Systems**, from $499. Student records, attendance, results, fees, report cards, timetables, and parent portals.
-* **E-Commerce Solutions**, from $399. Online stores with product catalogs, cart, checkout, payment integration, order management, and inventory.
-* **Digital Marketing**, from $99 per month. Social media management, content creation, Facebook and Instagram ads, Google Business Profile, and email marketing.
-* **Custom Software**, quoted per project. Business automation, CRM systems, inventory systems, and management tools built for your workflow.
-
-See full service details and packages at https://youngdevsofficial.com/service
+Final quotes depend on the scope of your project. See https://youngdevsofficial.com/service
 
 ## EduPilot for Liberian teachers
 
@@ -36,16 +33,12 @@ EduPilot is a teaching and curriculum tool. It is not a school administration or
 
 ## Training
 
-Our training is practical and project based. Published programs include:
+Our published training is online. Current published online courses include:
 
-* **Computer Basics**, 4 weeks, from $49. For complete beginners and office workers.
-* **Web Development**, 12 weeks, from $149. HTML, CSS, JavaScript, and PHP, ending with a live website.
-* **AI Video Creation**, 2 weeks, from $39. AI tools for video content, marketing, and social media.
-* **Digital Marketing**, 6 weeks, from $79.
-* **Graphic Design**, 6 weeks, from $69.
-* **School and corporate training**, custom quotes for schools, churches, and organizations.
+* **Digital Marketing**, US$5
+* **AI Video Creation**, 2 weeks, intended price 5,000 RWF
 
-Students receive certificates and portfolio projects. Training is available in person in Nyanza, Rwanda, and online.
+We have also delivered in-person training in the past at UNILAK. Contact us to ask what is currently open before you plan or pay.
 
 ## Real projects you can visit
 
@@ -55,7 +48,7 @@ These projects are already public on our website portfolio. Names and links only
 * [RoyalCare Medical Center](https://royalcaremedcenter.com/)
 * [YD Shop](https://youngdevsshop.com/)
 * [REACH Liberia](https://reachlib.org/)
-* [Youth Alliance for Climate Action](https://ya4c.org/)
+* [Youth In Action For Christ (YA4C)](https://ya4c.youngdevsofficial.com)
 * [ESFANS](https://esfans.com/)
 * Full portfolio: https://youngdevsofficial.com/portfolio
 
@@ -69,18 +62,14 @@ We share safe public projects here so students can study real code. Originals by
 
 Private and client code is never published here. Public repositories use example data only.
 
-## What clients and students say
-
-Testimonials published on our website include a school principal in Nyanza who moved student records and results online, a business owner in Monrovia who now receives orders through an online store, and a web development student who built a first website during training. Read them at https://youngdevsofficial.com/
-
 ## Why work with Young Devs
 
-* Affordable pricing built for African businesses and schools, with clear starting prices published in public.
+* Clear starting prices published in public.
 * We understand local needs in Liberia and Rwanda, including budgets and internet conditions.
 * Software and training come from one team, so we build your system and teach your people to use it.
 * Ongoing support after launch, in plain language.
 
-## Start a project or book training
+## Start a project or ask about training
 
 * Website: https://youngdevsofficial.com
 * WhatsApp: [+250 794 047 261](https://wa.me/250794047261)
