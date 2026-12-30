@@ -13,17 +13,17 @@
 
 **Young Devs Ltd builds websites, software, e-commerce, school systems and mobile apps, with practical tech training for Liberia, Rwanda and beyond.**
 
-We are based in Nyanza, Rwanda, with roots in Liberia. We work with schools, businesses, churches, organizations, and learners.
+Young Devs Ltd is in Nyanza, Rwanda. See our website for current services, courses, and prices: https://youngdevsofficial.com
 
-## Services and starting prices
+## Services
 
-* **Website**, from $299
-* **E-commerce**, from $699
-* **School system**, from $999
-* **Mobile app**, from $1299
-* **Custom software**, quoted per project
+* Website development
+* E-commerce
+* School systems
+* Mobile apps
+* Custom software
 
-Final quotes depend on the scope of your project. See https://youngdevsofficial.com/service
+Current service details and prices: https://youngdevsofficial.com/service
 
 ## EduPilot for Liberian teachers
 
@@ -33,12 +33,9 @@ EduPilot is a teaching and curriculum tool. It is not a school administration or
 
 ## Training
 
-Our published training is online. Current published online courses include:
+We offer practical online training. Course names, prices, and availability change, so this profile does not list them permanently.
 
-* **Digital Marketing**, US$5
-* **AI Video Creation**, 2 weeks, intended price 5,000 RWF
-
-We have also delivered in-person training in the past at UNILAK. Contact us to ask what is currently open before you plan or pay.
+See current courses here: https://youngdevsofficial.com/classes
 
 ## Real projects you can visit
 
@@ -68,7 +65,7 @@ More testimonials, including Essa Sheriff, Owner of ESFANS Academy and ESFANS He
 
 ## Open source and learning projects
 
-We share safe public projects here so students can study real code. Originals by our developer Samuel Bondo stay on his personal profile, and company copies are forked into this organization with credit to him. That way his personal profile keeps its work, and Young Devs still shows proof in public.
+We share safe public projects here so students can study real code. Originals by our developer Samuel Bondo stay on his personal profile, and company copies are forked into this organization with credit to him.
 
 * [ecommerce-web-app](https://github.com/Young-Devs-Ltd/ecommerce-web-app): a full online store built with React, Node.js, and MySQL for students and learners. Developed by Samuel Bondo.
 * [young-devs-offline-crm](https://github.com/Young-Devs-Ltd/young-devs-offline-crm): an offline customer, sales, payment, receipt, and task system that needs no hosting. Developed by Samuel Bondo.
@@ -76,18 +73,10 @@ We share safe public projects here so students can study real code. Originals by
 
 Private and client code is never published here. Public repositories use example data only.
 
-## Why work with Young Devs
-
-* Clear starting prices published in public.
-* We understand local needs in Liberia and Rwanda, including budgets and internet conditions.
-* Software and training come from one team, so we build your system and teach your people to use it.
-* Ongoing support after launch, in plain language.
-
-## Start a project or ask about training
+## Contact
 
 * Website: https://youngdevsofficial.com
+* Current courses: https://youngdevsofficial.com/classes
 * WhatsApp: [+250 794 047 261](https://wa.me/250794047261)
 * Email: info@youngdevsofficial.com
-* Location: Nyanza, Rwanda, serving Liberia, Rwanda, and clients online
-
-Tell us what you need to build or learn. We will reply and discuss the next step with you.
+* Location: Nyanza, Rwanda
