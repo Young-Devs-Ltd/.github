@@ -49,8 +49,22 @@ These projects are already public on our website portfolio. Names and links only
 * [YD Shop](https://youngdevsshop.com/)
 * [REACH Liberia](https://reachlib.org/)
 * [Youth In Action For Christ (YA4C)](https://ya4c.youngdevsofficial.com)
-* [ESFANS](https://esfans.com/)
+* [ESFANS Academy](https://efansacademy.com), developed by Young Devs
 * Full portfolio: https://youngdevsofficial.com/portfolio
+
+## Trusted by leaders we serve
+
+Exact testimonials published on our homepage:
+
+> Young Devs Ltd gave RoyalCare Health a professional digital presence our patients can trust.
+>
+> Ruzii James, CEO, RoyalCare Health LLC
+
+> Young Devs Ltd supports YA4C with reliable technology for youth ministry and administration.
+>
+> Falcon N. Dayrell, Head Administrator, YA4C
+
+More testimonials, including Essa Sheriff, Owner of ESFANS Academy and ESFANS Health School of Professional Studies, are published at https://youngdevsofficial.com/
 
 ## Open source and learning projects
 
