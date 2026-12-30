@@ -37,17 +37,26 @@ We offer practical online training. Course names, prices, and availability chang
 
 See current courses here: https://youngdevsofficial.com/classes
 
-## Real projects you can visit
+## Portfolio projects
 
-These projects are already public on our website portfolio. Names and links only. Client code stays private.
+Exact project names and countries from our public portfolio. Names and links only. Client code stays private. Full portfolio: https://youngdevsofficial.com/portfolio
 
-* [EduPilot](https://edupilot.youngdevsofficial.com/) for Liberian teachers
-* [RoyalCare Medical Center](https://royalcaremedcenter.com/)
-* [YD Shop](https://youngdevsshop.com/)
-* [REACH Liberia](https://reachlib.org/)
-* [Youth In Action For Christ (YA4C)](https://ya4c.youngdevsofficial.com)
-* [ESFANS Academy](https://efansacademy.com), developed by Young Devs
-* Full portfolio: https://youngdevsofficial.com/portfolio
+| Project | Country |
+|---------|---------|
+| [EduPilot Mobile App](https://play.google.com/store/apps/details?id=com.youngdevs.edupilot) | Mobile app |
+| [EduPilot Web Platform](https://edupilot.youngdevsofficial.com/) | Liberia |
+| [ESFANS Academy](https://efansacademy.com), developed by Young Devs | Liberia |
+| [ESFANS Health School of Professional Studies](https://esfans.com/) | Liberia |
+| [RoyalCare Medical Center](https://royalcaremedcenter.com/) | USA |
+| [REACH Liberia](https://reachlib.org/) | Liberia |
+| [Youth In Action For Christ (YA4C)](https://ya4c.youngdevsofficial.com) | Liberia |
+| [Barber Shop Booking App](https://samuelbondo.github.io/barber-shop/) | Rwanda |
+| [EQueue](https://equeue.youngdevsofficial.com/) | Rwanda |
+| [Gods Willing](https://godswilling.youngdevsofficial.com/) | Rwanda |
+| [YD Shop](https://youngdevsshop.com/) | Rwanda |
+| [Brew & Bean Café](https://samuelbondo.github.io/brew-bean-cafe/) | Rwanda |
+| [Aurelia Hair](https://samuelbondo.github.io/aurelia-hair/) | Rwanda |
+| [NovaFit Studio](https://samuelbondo.github.io/novafit-studio/) | Rwanda |
 
 ## Trusted by leaders we serve
 
