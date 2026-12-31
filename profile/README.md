@@ -19,13 +19,11 @@ Young Devs Ltd is in Nyanza, Rwanda. We build digital products for schools, busi
 
 ## Services
 
-| Service | What it covers |
-|---------|----------------|
-| Website development | Websites for organizations and businesses |
-| E-commerce | Online stores and selling systems |
-| School systems | Digital systems for schools |
-| Mobile apps | Apps for services users need on their phones |
-| Custom software | Software built for a specific workflow |
+- **Website development:** Websites for organizations and businesses
+- **E-commerce:** Online stores and selling systems
+- **School systems:** Digital systems for schools
+- **Mobile apps:** Apps for services users need on their phones
+- **Custom software:** Software built for a specific workflow
 
 Current service details: [youngdevsofficial.com/service](https://youngdevsofficial.com/service)
 
@@ -47,23 +45,21 @@ See current courses: [youngdevsofficial.com/classes](https://youngdevsofficial.c
 
 Names, countries, and links only. Client code stays private. Full portfolio: [youngdevsofficial.com/portfolio](https://youngdevsofficial.com/portfolio)
 
-| Project | Country |
-|---------|---------|
-| [EduPilot Mobile](https://play.google.com/store/apps/details?id=com.youngdevs.edupilot) |  |
-| [RoyalCare Health LLC](https://royalcarehealthllc.com/) | USA |
-| [YDShop](https://shop.youngdevsofficial.com/) | Rwanda |
-| [REACH](https://reach.youngdevsofficial.com/) | USA |
-| [YA4C](https://ya4c.youngdevsofficial.com) | Rwanda |
-| [ESFANS Academy](https://efansacademy.com), developed by Young Devs | Liberia |
-| [Ganta Obo Barbershop](https://gantaobobarbershop.free.nf/index.php) | Liberia |
-| [E-Queue](https://e-queueportal.gt.tc/visitor.php) | Rwanda |
-| [God's Willing](https://godwilling.gt.tc/public/) | Liberia |
-| [EduPilot Web](https://edupilot.youngdevsofficial.com/) |  |
-| [UNSEA](https://unsea1.org/) | Rwanda |
-| [ESFANS Health School of Professional Studies](https://nursing.efansacademy.com), developed by Young Devs | Liberia |
-| [Liberia Shop](https://lib-onlineshop.gt.tc/?i=2), CTO Archie K Gonwoe Jr | Liberia |
-| SUYA | Liberia |
-| [SAVE LIFE PODIM](https://savelife.youngdevsofficial.com), developed by Young Devs Ltd. Humanitarian, verified, and transparent. |  |
+- [EduPilot Mobile](https://play.google.com/store/apps/details?id=com.youngdevs.edupilot)
+- [RoyalCare Health LLC](https://royalcarehealthllc.com/) — USA
+- [YDShop](https://shop.youngdevsofficial.com/) — Rwanda
+- [REACH](https://reach.youngdevsofficial.com/) — USA
+- [YA4C](https://ya4c.youngdevsofficial.com) — Rwanda
+- [ESFANS Academy](https://efansacademy.com), developed by Young Devs — Liberia
+- [Ganta Obo Barbershop](https://gantaobobarbershop.free.nf/index.php) — Liberia
+- [E-Queue](https://e-queueportal.gt.tc/visitor.php) — Rwanda
+- [God's Willing](https://godwilling.gt.tc/public/) — Liberia
+- [EduPilot Web](https://edupilot.youngdevsofficial.com/)
+- [UNSEA](https://unsea1.org/) — Rwanda
+- [ESFANS Health School of Professional Studies](https://nursing.efansacademy.com), developed by Young Devs — Liberia
+- [Liberia Shop](https://lib-onlineshop.gt.tc/?i=2), CTO Archie K Gonwoe Jr — Liberia
+- SUYA — Liberia
+- [SAVE LIFE PODIM](https://savelife.youngdevsofficial.com), developed by Young Devs Ltd. Humanitarian, verified, and transparent.
 
 ## Trusted by leaders we serve
 
@@ -85,12 +81,10 @@ More testimonials, including Essa Sheriff, Owner of ESFANS Academy and ESFANS He
 
 Public projects for students and learners, with credit to the developers who built them. Private and client code is never published here. Public repositories use example data only.
 
-| Project | Credit |
-|---------|--------|
-| [ecommerce-web-app](https://github.com/Young-Devs-Ltd/ecommerce-web-app), a full online store built with React, Node.js, and MySQL | Samuel Bondo |
-| [young-devs-offline-crm](https://github.com/Young-Devs-Ltd/young-devs-offline-crm), an offline customer, sales, payment, receipt, and task system that needs no hosting | Samuel Bondo |
-| [young-devs-excel-crm](https://github.com/Young-Devs-Ltd/young-devs-excel-crm), the same business system in Excel, with app style screens | Samuel Bondo |
-| [Liberia Shop](https://lib-onlineshop.gt.tc/?i=2) | CTO Archie K Gonwoe Jr |
+- [ecommerce-web-app](https://github.com/Young-Devs-Ltd/ecommerce-web-app), a full online store built with React, Node.js, and MySQL — Samuel Bondo
+- [young-devs-offline-crm](https://github.com/Young-Devs-Ltd/young-devs-offline-crm), an offline customer, sales, payment, receipt, and task system that needs no hosting — Samuel Bondo
+- [young-devs-excel-crm](https://github.com/Young-Devs-Ltd/young-devs-excel-crm), the same business system in Excel, with app style screens — Samuel Bondo
+- [Liberia Shop](https://lib-onlineshop.gt.tc/?i=2) — CTO Archie K Gonwoe Jr
 
 Original open source work by Samuel Bondo also lives on his personal profile: [github.com/samuelbondo](https://github.com/samuelbondo)
 
